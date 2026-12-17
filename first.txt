@@ -1,2 +1,3 @@
 Name: Nithin 
 department: CSE
+Course: B.E
